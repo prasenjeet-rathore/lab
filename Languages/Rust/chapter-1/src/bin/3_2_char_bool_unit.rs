@@ -6,7 +6,9 @@
 
 fn main(){
 
-    fn say_hi(){ println!("hi");}
+    fn say_hi() { 
+        println!("hi");
+    }
 
     let v: () = say_hi();
     assert_eq!(v,());
