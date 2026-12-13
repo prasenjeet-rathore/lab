@@ -5,8 +5,9 @@
 
 fn main(){
     let z = {
-        2 * 3;
+        2 * 3 // ; //the semi colon creates a new statement
     };
-
-    assert_eq!(z,());
+    
+    println!("{}",z); //uncomment when removing semi-colon after 2*3
+   // assert_eq!(z,()); 
 }
